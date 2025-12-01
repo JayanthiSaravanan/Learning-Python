@@ -1,0 +1,6 @@
+
+meghna = input("Enter the Meghna Status:")
+if(meghna=="Saara"):
+   print("Meghna meets Saara")
+else:
+  print("Meghna meets Thaara")
